@@ -18,5 +18,4 @@ MoqueteMoqueteMoqueteMoqueteMoqueteMoqueteMoqueteMoqueteMoqueteMoqueteMoqueteMoq
 
 
 
-Capitulo 4 terminado
-actualizacion de la tienda y (un poco)mas xd
+me olvide de publicar la update :v 
