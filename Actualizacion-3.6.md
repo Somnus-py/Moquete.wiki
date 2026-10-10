@@ -1,0 +1,1 @@
+hise unos pequeños arreglos para la version de celular y aproveche para agreguegar unas cosas mas xd 
