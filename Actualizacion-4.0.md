@@ -11,3 +11,9 @@ no es genial?
 la vida siempre de...
 
 MOQUETES
+
+
+
+
+
+posdata: hice una actualizacion 4.1 para arreglar errores de celular,aunque nada mas que solo eso
